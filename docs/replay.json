@@ -1,0 +1,12 @@
+{
+  "scenario": "fixed in-flight job consumes 90 kW with background; cap drops to 80 kW",
+  "clock": 1,
+  "event_version": 3,
+  "duplicates_ignored": 1,
+  "stale_plan_rejected": true,
+  "new_plan_status": "INFEASIBLE",
+  "diagnostics": [
+    "capacity: 1 (90 > 80 kW)"
+  ],
+  "final_version": 3
+}

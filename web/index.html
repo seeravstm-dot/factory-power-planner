@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Цех под лимитом | Симулятор</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body><main>
+<header><div class="identity"><span class="mark" aria-hidden="true">ϟ</span><div>ЦЕХ ПОД ЛИМИТОМ<small>FACTORY POWER PLANNER</small></div></div><div class="mode"><i></i> Учебная симуляция</div></header>
+<section class="hero"><div class="overline">ДИСПЕТЧЕРСКАЯ / СМЕНА A</div><h1>План, который<br>выдержит лимит<span>.</span></h1><p>Перестройте смену при снижении доступной мощности. Цифры синтетические, оборудование не подключено.</p></section>
+<section class="control" aria-label="Управление"><label for="cap">Лимит для сценария <output id="capLabel">110 кВт</output><input type="range" min="20" max="200" value="110" step="1" id="cap"></label><button id="plan" class="primary">Проверить сценарий</button><button id="live">Рассчитать текущий</button><button id="reload">Обновить</button></section>
+<div id="status" class="notice" role="status" aria-live="polite">Загружаю смену…</div>
+<div class="kpis"><div><small>ЗАКАЗЫ В СРОК</small><strong id="orders">—</strong></div><div><small>ПИК МОЩНОСТИ</small><strong id="peak">—</strong></div><div><small>ПРЕВЫШЕНИЯ</small><strong id="over">—</strong></div><div><small>РЕВИЗИЯ СОСТОЯНИЯ</small><strong id="rev">—</strong></div></div>
+<section class="panel"><div class="panel-title"><div><h2>Мощность по ходу смены</h2><small>Шаг 30 минут · значения в кВт</small></div><span class="key"><b class="before"></b>Исходный <b class="after"></b>Новый <b class="limit"></b>Лимит</span></div><svg id="chart" viewBox="0 0 780 230" role="img" aria-label="График мощности по интервалам"></svg></section>
+<section class="panel"><div class="panel-title"><div><h2>Расписание по станкам</h2><small>Под каждой операцией указано время начала и окончания</small></div><button id="apply" disabled>Принять в симуляции</button></div><div id="timeline"></div></section>
+<section class="panel"><div class="panel-title"><div><h2>Что изменилось</h2><small>Сравнение с исходным графиком на той же смене</small></div></div><div id="details"></div></section>
+<footer>ДЕМО · PYTHON CP-SAT / GO TELEMETRY / SQLITE REVISION LOG</footer>
+</main></body></html>

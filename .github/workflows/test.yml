@@ -1,0 +1,33 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24.x"
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -v
+      # The README quotes numbers. This re-derives them on the runner and fails
+      # if a proven-optimal plan, a greedy baseline or the replay report moved,
+      # so a stale claim cannot survive a push.
+      - name: README numbers must reproduce
+        run: python tooling/check-claims.py
+      - run: go test ./...
+      - run: node --check web/app.js

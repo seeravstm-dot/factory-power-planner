@@ -1,0 +1,127 @@
+[
+  {
+    "case": "small_exact",
+    "orders": 3,
+    "operations": 4,
+    "slots": 5,
+    "baseline": {
+      "missed_priority": 0,
+      "moved_slots": 0,
+      "energy_units": 1020,
+      "peak_kw": 95,
+      "done_orders": 3
+    },
+    "status": "OPTIMAL",
+    "algorithm": "cp_sat",
+    "plan": {
+      "missed_priority": 0,
+      "moved_slots": 0,
+      "energy_units": 800,
+      "peak_kw": 95,
+      "done_orders": 3
+    },
+    "violation_count": 0,
+    "elapsed_ms": 10.307,
+    "solver_ms": 6.885
+  },
+  {
+    "case": "demo_110kW",
+    "orders": 8,
+    "operations": 16,
+    "slots": 24,
+    "baseline": {
+      "missed_priority": 14,
+      "moved_slots": 0,
+      "energy_units": 5510,
+      "peak_kw": 98,
+      "done_orders": 5
+    },
+    "status": "OPTIMAL",
+    "algorithm": "cp_sat",
+    "plan": {
+      "missed_priority": 7,
+      "moved_slots": 0,
+      "energy_units": 6302,
+      "peak_kw": 108,
+      "done_orders": 6
+    },
+    "violation_count": 0,
+    "elapsed_ms": 197.913,
+    "solver_ms": 188.01
+  },
+  {
+    "case": "seed_11_24_orders",
+    "orders": 24,
+    "operations": 55,
+    "slots": 48,
+    "baseline": {
+      "missed_priority": 19,
+      "moved_slots": 0,
+      "energy_units": 16853,
+      "peak_kw": 143,
+      "done_orders": 19
+    },
+    "status": "FEASIBLE",
+    "algorithm": "cp_sat",
+    "plan": {
+      "missed_priority": 18,
+      "moved_slots": 0,
+      "energy_units": 15642,
+      "peak_kw": 138,
+      "done_orders": 20
+    },
+    "violation_count": 0,
+    "elapsed_ms": 3045.263,
+    "solver_ms": 3005.08
+  },
+  {
+    "case": "seed_29_60_orders",
+    "orders": 60,
+    "operations": 148,
+    "slots": 48,
+    "baseline": {
+      "missed_priority": 160,
+      "moved_slots": 0,
+      "energy_units": 17742,
+      "peak_kw": 143,
+      "done_orders": 26
+    },
+    "status": "FEASIBLE",
+    "algorithm": "cp_sat",
+    "plan": {
+      "missed_priority": 160,
+      "moved_slots": 0,
+      "energy_units": 17826,
+      "peak_kw": 141,
+      "done_orders": 26
+    },
+    "violation_count": 0,
+    "elapsed_ms": 3102.968,
+    "solver_ms": 3003.98
+  },
+  {
+    "case": "seed_37_120_orders",
+    "orders": 120,
+    "operations": 305,
+    "slots": 48,
+    "baseline": {
+      "missed_priority": 427,
+      "moved_slots": 0,
+      "energy_units": 18995,
+      "peak_kw": 144,
+      "done_orders": 30
+    },
+    "status": "FEASIBLE",
+    "algorithm": "cp_sat",
+    "plan": {
+      "missed_priority": 427,
+      "moved_slots": 0,
+      "energy_units": 18995,
+      "peak_kw": 144,
+      "done_orders": 30
+    },
+    "violation_count": 0,
+    "elapsed_ms": 3202.904,
+    "solver_ms": 3004.023
+  }
+]
